@@ -47,6 +47,6 @@ node 源码/build.mjs
 - three.js：MIT。星点：耶鲁亮星表 BSC5。
 - 模型、贴图、声音全部由代码生成，没有引用别人的模型或素材。
 
-## 私有网页
+## 在线网页
 
 https://quietcatalpa.github.io/yixiangtai/
